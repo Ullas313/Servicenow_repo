@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="39486b71836c3210913fffefeeaad39d" label="cabability" max_length="40" name="x_1843515_traini_0_cabability" type="collection">
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element choice="1" label="Type" max_length="40" name="type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Cots" sequence="0" value="cots"/>
+                <element inactive_on_update="false" label="Full stack" sequence="1" value="full_stack"/>
+            </choice>
+        </element>
+    </element>
+</database>

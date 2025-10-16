@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1675741e83e4b210913fffefeeaad31d" extends="task" label="Training Request" max_length="40" name="x_1843515_traini_0_training_request2" type="collection"/>
+</database>

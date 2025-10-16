@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3f72f8d683e4b210913fffefeeaad3af" extends="task" label="Training Request" max_length="40" name="x_1843515_traini_0_training_request" type="collection">
+        <element label="Delivary" max_length="32" name="delivary" reference="x_1843515_traini_0_delivery" type="reference"/>
+    </element>
+</database>

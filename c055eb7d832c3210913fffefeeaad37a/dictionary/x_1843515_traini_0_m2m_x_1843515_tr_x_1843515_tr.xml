@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="68a010c683207210913fffefeeaad302" label="x_1843515_traini_0_m2m_Students_Deliveries" max_length="40" name="x_1843515_traini_0_m2m_x_1843515_tr_x_1843515_tr" type="collection">
+        <element attributes="encode_utf8=false" label="Deliveries" max_length="32" name="x_1843515_traini_0_delivery" reference="x_1843515_traini_0_delivery" type="reference"/>
+        <element attributes="encode_utf8=false" label="Students" max_length="32" name="x_1843515_traini_0_students" reference="x_1843515_traini_0_students" type="reference"/>
+        <index name="index">
+            <element name="x_1843515_traini_0_delivery"/>
+        </index>
+        <index name="index2">
+            <element name="x_1843515_traini_0_students"/>
+        </index>
+    </element>
+</database>
